@@ -18,11 +18,14 @@ Start fresh with the settings screen, which asks for confirmation before deletin
 
 ## Screenshots
 
-Capture three actual screenshots after installing the release APK: habit list, habit detail and first launch. See scripts/capture-store.sh. Do not submit mock screenshots.
+![Habit list](store/screenshot-1.jpg)
+![Habit detail](store/screenshot-2.jpg)
+![Settings](store/screenshot-3.jpg)
 
 ## Release build
 
-- APK on Google Drive: Pending actual build and upload.
+- APK on GitHub Releases: https://github.com/jeevankag2006-tech/task-7-dailyticks-release-jeevan-20261215-021450/releases/tag/v1.0.0
+- Google Drive: Not supplied (GitHub-only submission).
 - Version: 1.0.0
 - Permissions: No app-specific sensitive permissions requested; verify merged release manifest.
 - Tested on: Pending actual two-size device tests.

@@ -12,9 +12,8 @@ Checking your app
   PASS  eas.json makes an APK to install for testing, and an AAB for the store (TODO 7)
   PASS  The store listing has a name of 30 characters at most, and a short description of 80 (TODO 8)
   PASS  The full description says what the app does, in 4,000 characters at most (TODO 8)
-  FAIL  Three screenshots, sized as Google Play wants them (TODO 8)
-        store-listing.md shows 0 screenshots: show three, as ![what it shows](store/...)
+  PASS  Three screenshots, sized as Google Play wants them (TODO 8)
   FAIL  store-listing.md has the Google Drive link to the APK, and the build details (do this last)
         paste the Google Drive link to your APK under "Release build", shared so that anyone with the link can view it
 
-12 of 14 checks passed.
+13 of 14 checks passed.

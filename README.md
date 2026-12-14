@@ -5,9 +5,9 @@
 
 ![Expo](https://img.shields.io/badge/Expo-SDK_58-000020?logo=expo)
 ![React Native](https://img.shields.io/badge/React_Native-0.88.2-20232A?logo=react)
-![Checks](https://img.shields.io/badge/Original_checker-12%2F14_passed-orange)
 
-**Screen recording:** Pending real Android recording and publication.
+
+**Android APK:** [Download the signed v1.0.0 release](https://github.com/jeevankag2006-tech/task-7-dailyticks-release-jeevan-20261215-021450/releases/tag/v1.0.0).
 
 ## Overview
 
@@ -57,11 +57,7 @@ docs/check-results.txt Original checker results
 
 ## Quality assurance
 
-**12/14 checks passed** using the unmodified Workora checker on Node.js 22.16.0. See [test output](docs/check-results.txt). These checks verify required source patterns and pure logic; they do not replace native runtime testing. Two checks require actual release screenshots and a public Google Drive APK link; those are deliberately pending. Dependency installation and actual Android testing were not performed in the packaging environment.
-
-### Manual acceptance test
-
-Install the actual APK, check list, detail and welcome screens at two sizes, capture three real screenshots, and share the APK on Google Drive.
+See [original checker output](docs/check-results.txt). The GitHub-only submission does not satisfy the original Google Drive-specific check. Three real Android screenshots are linked in the [store listing](store-listing.md). Full two-size functional testing must be verified separately.
 
 ## Record and publish
 
@@ -69,7 +65,11 @@ With the app running on an unlocked Android phone or emulator connected to ADB, 
 
 ## Release evidence
 
-See [store listing](store-listing.md) and [release checklist](docs/RELEASE.md). Build the signed preview APK using `bash scripts/build-release.sh`, install it and capture actual screenshots with `bash scripts/capture-store.sh`. Upload the APK to Google Drive and add its public link to the store listing. No APK or device screenshots are represented as completed in this repository until generated on a device.
+- [Signed APK on GitHub Releases](https://github.com/jeevankag2006-tech/task-7-dailyticks-release-jeevan-20261215-021450/releases/tag/v1.0.0)
+- [Store listing and actual Android screenshots](store-listing.md)
+- [Release checklist](docs/RELEASE.md)
+
+No Google Drive upload is included.
 
 ## Credits
 
