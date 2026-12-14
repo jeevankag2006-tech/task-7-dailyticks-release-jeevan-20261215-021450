@@ -1,0 +1,20 @@
+Checking your app
+
+  PASS  This is an Expo project, with expo-splash-screen and the packages from task 4 installed
+  PASS  The app's files are the kit's: Daily Ticks, make-icons.mjs and store-listing.md
+  PASS  Daily Ticks itself works, as at the end of task 4 (done for you)
+  PASS  The app has a name of its own and a version number (TODO 1)
+  PASS  The icon is your own: a square PNG, 1024 by 1024 (TODO 2)
+  PASS  Android's adaptive icon has a foreground, a monochrome picture and a colour (TODO 3)
+  PASS  The splash screen is set with expo-splash-screen: a picture, its width and a colour (TODO 4)
+  PASS  A package name of your own, in the form Expo and Android accept (TODO 5)
+  PASS  The permissions Daily Ticks never needs are blocked (TODO 6)
+  PASS  eas.json makes an APK to install for testing, and an AAB for the store (TODO 7)
+  PASS  The store listing has a name of 30 characters at most, and a short description of 80 (TODO 8)
+  PASS  The full description says what the app does, in 4,000 characters at most (TODO 8)
+  FAIL  Three screenshots, sized as Google Play wants them (TODO 8)
+        store-listing.md shows 0 screenshots: show three, as ![what it shows](store/...)
+  FAIL  store-listing.md has the Google Drive link to the APK, and the build details (do this last)
+        paste the Google Drive link to your APK under "Release build", shared so that anyone with the link can view it
+
+12 of 14 checks passed.

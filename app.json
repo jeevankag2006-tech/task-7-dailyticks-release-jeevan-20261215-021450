@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Daily Ticks",
+    "slug": "dailyticks-release-jeevan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.jeevanv.dailyticksrelease",
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.READ_CONTACTS"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app/adaptive-foreground.png",
+        "monochromeImage": "./assets/app/adaptive-monochrome.png",
+        "backgroundColor": "#17634c"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.jeevanv.dailyticksrelease"
+    },
+    "icon": "./assets/app/icon.png",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/app/splash.png",
+          "imageWidth": 200,
+          "backgroundColor": "#17634c"
+        }
+      ]
+    ]
+  }
+}
